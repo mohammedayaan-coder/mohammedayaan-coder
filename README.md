@@ -32,22 +32,6 @@ Outside of tech, I enjoy **video editing, content creation, photography, gaming,
     src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
   />
 </picture>
-
----
-
-## 🧠 What I'm Focused On
-
-```text
-🤖 Artificial Intelligence
-🐍 Python & DSA
-🌐 Backend Development
-📐 Mathematics for AI/ML
-🧩 Software Engineering
-🚀 Building Real-World Projects
-```
-
-My long-term goal is to become an **AI Engineer** capable of building useful, reliable and intelligent software.
-
 ---
 
 ## 💻 Tech Stack
@@ -83,25 +67,6 @@ My long-term goal is to become an **AI Engineer** capable of building useful, re
 `NumPy` `Pandas` `FastAPI` `Flask` `SQL` `PostgreSQL` `Machine Learning` `Generative AI` `LLMs`
 
 ---
-
-## 🚀 Featured Projects
-
-### 🤖 Jarvis — Python AI Assistant
-
-A personal desktop assistant built with Python, combining **voice interaction, automation and AI**.
-
-**Explored:** Python • Speech Recognition • Text-to-Speech • Gemini API • Automation • OS Control
-
----
-
-### 🛒 Amazon Clone
-
-A frontend recreation of an Amazon-style shopping interface built to strengthen my **HTML & CSS fundamentals**.
-
-**Built with:** HTML • CSS
-
----
-
 ### 🌐 Developer Portfolio
 
 My personal portfolio showcasing my projects, skills, journey and interests.
@@ -154,19 +119,6 @@ I enjoy combining **technology + creativity** to tell stories and document my jo
 
 ---
 
-## 📈 Currently Learning
-
-```text
-Python                  ████████████░░
-Data Structures & Algo  ████████░░░░░░
-AI / ML                 █████░░░░░░░░░
-AI Mathematics          ██████░░░░░░░░
-Backend Development     █████░░░░░░░░░
-Generative AI           ███░░░░░░░░░░░
-```
-
----
-
 ## 📊 GitHub Analytics
 
 <p align="center">
@@ -186,17 +138,4 @@ Generative AI           ███░░░░░░░░░░░
 
 ---
 
-### ⚡ A little more about me
-
-```python
-while learning:
-    code()
-    build()
-    create()
-    fail()
-    learn()
-    repeat()
-```
-
-**Still learning. Still building. Still becoming. 🚀**
 
