@@ -97,26 +97,6 @@ Contributed to:
 * Programming sessions
 * Student onboarding
 * CS50x introductions
-
----
-
-## 🎬 My Creative Side
-
-Alongside development, I'm passionate about **video editing and content creation**.
-
-🎥 Reels & short-form content
-💻 Coding & tech content
-🎓 College & lifestyle content
-🎮 Gaming content
-📸 Photography & visual storytelling
-🎬 CapCut editing
-
-I enjoy combining **technology + creativity** to tell stories and document my journey.
-
-### 📱 Creator
-
-**Instagram:** [@syntaxhyder](https://instagram.com/syntaxhyder)
-
 ---
 
 ## 📊 GitHub Analytics
