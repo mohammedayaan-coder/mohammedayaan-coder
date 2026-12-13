@@ -99,6 +99,8 @@ Contributed to:
 * CS50x introductions
 ---
 
+[![AI-Atlas](https://getaiatlas.com/api/badge/mohammedayaan-coder)](https://getaiatlas.com/u/mohammedayaan-coder)
+
 ## 📊 GitHub Analytics
 
 <p align="center">
