@@ -64,7 +64,7 @@ Outside of tech, I enjoy **video editing, content creation, photography, gaming,
 
 ### Currently Exploring
 
-`NumPy` `Pandas` `FastAPI` `Flask` `SQL` `PostgreSQL` `Machine Learning` `Generative AI` `LLMs`
+`NumPy` `Pandas` `FastAPI` `Machine Learning` `Generative AI` `LLMs` `AI` 
 
 ---
 ### 🌐 Developer Portfolio
